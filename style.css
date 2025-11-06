@@ -1,0 +1,45 @@
+.hero-section {
+    background-size: cover;
+    padding: 100px 0;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-section h1 {
+    animation: fadeInUp 1.5s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.park-price {
+    font-weight: bold;
+    color: #28a745; /* Verde éxito de Bootstrap */
+    font-size: 1.1rem;
+}
+
+body {
+    cursor: url('https://www.flaticon.com/svg/v2/svg/107/107800.svg') 16 16, auto;
+}
